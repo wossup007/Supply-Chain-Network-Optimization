@@ -60,9 +60,9 @@ The dataset contains:
 
 | Metric                       | Value             |
 |------------------------------|-------------------|
-| Historical Total Cost        | $1,563,222        |
-| Optimized Total Cost         | $1,554,878        |
-| **Cost Savings**             | **$8,444**        |
+| Historical Total Cost        | $1,5633,222       |
+| Optimized Total Cost         | $1,5548,778       |
+| **Cost Savings**             | **$8,4444**       |
 | Orders Reassigned            | 1,304             |
 | Load reduced on PLANT03      | –1,167 orders     |
 
